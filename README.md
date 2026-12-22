@@ -79,3 +79,9 @@ Calling the SlipHaul API, creating a key, or paying with x402 means you accept t
 ## License
 
 [MIT](LICENSE)
+
+## Glama
+
+SlipHaul is listed on Glama as a remote MCP connector: [SlipHaul on Glama](https://glama.ai/mcp/connectors/com.sliphaul/mcp). There you can browse the server's tools and its quality rating, and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![SlipHaul MCP connector](https://glama.ai/mcp/connectors/com.sliphaul/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.sliphaul/mcp)
