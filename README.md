@@ -1,5 +1,7 @@
 # SlipHaul examples
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agrandrey-sys-sliphaul-examples-f2cf66fc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agrandrey-sys-sliphaul-examples-f2cf66fc)
+
 Small examples that show how an AI agent calls [SlipHaul](https://sliphaul.com), pay-per-use freight paperwork from Northwest Enterprises Inc.
 
 SlipHaul turns trucking paperwork into finished documents: invoice packets from rate confirmations, detention claims, carrier checks, IFTA quarterly prep, driver pay sheets, Load Link, cargo damage claim drafts, broker demand letter drafts and toll matching. There are 17 pay-per-call agent tools, priced from $0.25 to $4.99 at the time of writing. Failed calls are free. New human accounts receive a 60-day trial; trial-account API/MCP calls are capped at 25 per day. x402 routes remain paid throughout the trial.
